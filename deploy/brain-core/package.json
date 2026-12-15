@@ -14,7 +14,7 @@
     "ready-check": "curl -sf http://localhost:3001/ready || exit 1"
   },
   "dependencies": {
-    "hono": "^4.4.0",
+    "hono": "^5.0.1",
     "@hono/node-server": "^1.11.0",
     "@supabase/supabase-js": "^2.101.1",
     "nats": "^2.28.0"
